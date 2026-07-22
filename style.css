@@ -183,7 +183,7 @@ header {
     text-align: center;
 
     background: linear-gradient(to bottom, var(--cream1), var(--cream2));
-
+    padding-top: 100px;
     margin-top: 80px;
 }
 
